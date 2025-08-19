@@ -17,7 +17,7 @@ const Game = () => {
   // Use state to track game area dimensions based on screen size
   const [gameAreaWidth, setGameAreaWidth] = useState(800);
   const [gameAreaHeight, setGameAreaHeight] = useState(500);
-  const gravity = 0.01; // Reduced gravity to make fish fall slower
+  const gravity = 0.005; // Reduced gravity to make fish fall slower
   const jumpStrength = - 50; // Reduced jump strength for more control
   const [obstacleSpeed, setObstacleSpeed] = useState(5); // Slowed down obstacles
   const gapSize = 180;
